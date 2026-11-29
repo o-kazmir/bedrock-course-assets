@@ -1,0 +1,8 @@
+### Звичайна відповідь (урок 4)
+POST http://localhost:3000/assistant/ask
+Content-Type: application/json
+
+{ "question": "Чим годувати кошеня у 3 місяці?" }
+
+### Стрімінг через Server-Sent Events (урок 4). У терміналі: curl -N "http://localhost:3000/assistant/stream?question=..."
+GET http://localhost:3000/assistant/stream?question=Як%20привчити%20кота%20до%20когтеточки%3F

@@ -1,0 +1,11 @@
+### Модель викликає getOrderStatus (урок 5)
+POST http://localhost:3000/assistant/ask
+Content-Type: application/json
+
+{ "question": "Що із замовленнями 10235 і 10236?" }
+
+### JSON за схемою через примусовий виклик saveRequest (урок 5)
+POST http://localhost:3000/assistant/triage
+Content-Type: application/json
+
+{ "message": "Миска із замовлення 10235 приїхала розбитою, що робити?" }
