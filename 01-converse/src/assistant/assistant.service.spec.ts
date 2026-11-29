@@ -42,7 +42,7 @@ describe('AssistantService.ask', () => {
 
     const input = bedrockMock.commandCalls(ConverseCommand)[0].args[0].input;
     expect(input.modelId).toBe('test-model');
-    expect(input.system?.[0].text).toContain('Котячий Двір');
+    expect(input.system?.[0].text).toContain('Мурчик');
     expect(input.messages).toEqual([
       { role: 'user', content: [{ text: 'Чим годувати кошеня?' }] },
     ]);

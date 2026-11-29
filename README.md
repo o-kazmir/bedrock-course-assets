@@ -2,7 +2,7 @@
 
 Complete, runnable code for the [«Основи AWS Bedrock»](https://devs-hive.tech/courses/bedrock-basics) course on Devs Hive.
 
-Across the course we build one small Nest.js service: the assistant of «Котячий Двір» (Kotyachyi Dvir), a fictional online shop for cat owners. It talks to Amazon Bedrock through the bare AWS SDK v3: the Converse API, streaming, tool use, a Guardrail and a Knowledge Base. Every folder is a self-contained snapshot of the project at the end of a lesson.
+Across the course we build one small Nest.js service: the assistant of «Мурчик» (Murchyk), a fictional online shop for cat owners. It talks to Amazon Bedrock through the bare AWS SDK v3: the Converse API, streaming, tool use, a Guardrail and a Knowledge Base. Every folder is a self-contained snapshot of the project at the end of a lesson.
 
 ## Quick start
 
